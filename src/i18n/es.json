@@ -1,0 +1,138 @@
+{
+  "skip": "Saltar al contenido",
+  "nav": {
+    "label": "Principal",
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "skills": "Habilidades",
+    "about": "Sobre mí",
+    "contact": "Contacto",
+    "menu": "Menú",
+    "lang": "Switch to English"
+  },
+  "hero": {
+    "role": "Ingeniero de Software",
+    "intro": "Desarrollador de software con más de 5 años de experiencia creando páginas y aplicaciones web con JavaScript, TypeScript y React, y conectándolas con datos del servidor.",
+    "contact": "Contáctame",
+    "cv": "Descargar CV",
+    "whoami": "Manuel Damián, Ingeniero de Software",
+    "installed": "Instalado. Esta ventana funciona con él."
+  },
+  "projects": {
+    "title": "Código Abierto",
+    "summary": "Una ventana de terminal animada y ligera para React, escrita en TypeScript. Escribe comandos, dibuja barras de progreso y recibe líneas como arreglo o como JSX. La terminal al inicio de esta página es ese componente.",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "copyFail": "No se pudo copiar. Selecciona el comando y cópialo manualmente.",
+    "npm": "Ver en npm",
+    "github": "Ver en GitHub"
+  },
+  "experience": {
+    "title": "Experiencia",
+    "jobs": [
+      {
+        "company": "NeonDomain",
+        "role": "Desarrollador Full Stack",
+        "points": [
+          "Construí componentes en React y gestioné su comportamiento y estado.",
+          "Escribí JavaScript y TypeScript con manejo de errores.",
+          "Creé y mantuve conexiones cliente-servidor con Node.js.",
+          "Verifiqué APIs con Postman.",
+          "Creé bases de datos y tablas SQL, y gestioné su información.",
+          "Organicé y mantuve el código con Git."
+        ]
+      },
+      {
+        "company": "VoolcanCode",
+        "role": "Desarrollador Frontend",
+        "points": [
+          "Construí páginas web responsivas con HTML y CSS.",
+          "Creé componentes de interfaz con JavaScript y React.",
+          "Escribí código limpio en TypeScript para prevenir errores que JavaScript deja pasar.",
+          "Creé y mantuve conexiones cliente-servidor con Node.js, JavaScript y TypeScript, manejando datos asíncronos y errores.",
+          "Usé Postman para probar APIs y verificar su información.",
+          "Organicé y mantuve el código con Git."
+        ]
+      },
+      {
+        "company": "AgileThought",
+        "role": "Desarrollador Frontend",
+        "points": [
+          "Construí funcionalidades web con React y JavaScript.",
+          "Conecté la interfaz con servicios backend y manejé sus respuestas.",
+          "Organicé y mantuve el código con Git."
+        ]
+      },
+      {
+        "company": "Softtek",
+        "role": "Ingeniero de Software",
+        "points": [
+          "Di mantenimiento a herramientas internas de desarrollo y corregí errores.",
+          "Organicé y mantuve el código con Git."
+        ]
+      },
+      {
+        "company": "TCS (Tata Consultancy Services)",
+        "role": "Ingeniero de Software",
+        "points": [
+          "Apoyé en el mantenimiento de software y el procesamiento de información.",
+          "Creé y modifiqué consultas SQL básicas.",
+          "Organicé y mantuve el código con Git."
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "title": "Habilidades",
+    "responsive": "Diseño responsivo",
+    "inProgress": "Certificación en curso",
+    "use": {
+      "react": "Componentes, su comportamiento y estado.",
+      "ts": "Código más limpio y errores evitados antes de que ocurran.",
+      "js": "Lógica de aplicación, datos asíncronos y manejo de errores.",
+      "node": "Conexiones entre el cliente y el servidor.",
+      "sql": "Bases de datos, tablas y consultas.",
+      "postman": "Pruebas de APIs.",
+      "html": "Estructura de páginas.",
+      "css": "Estilos.",
+      "git": "Control de versiones.",
+      "responsive": "Cualquier pantalla.",
+      "aws": "La nube es mi siguiente paso."
+    }
+  },
+  "about": {
+    "title": "Sobre Mí",
+    "body": "Construyo la parte de un producto que las personas ven y usan, y sé conectarla con datos del servidor, gestionar esa información y mantener el código bajo control de versiones. Disfruto trabajar en equipo y asegurarme de que los proyectos sean fáciles de usar.",
+    "photo": "Retrato de Manuel Damián",
+    "years": "5+",
+    "yearsLabel": "años creando páginas y aplicaciones web",
+    "educationTitle": "Formación",
+    "degree": "Ingeniería de Software",
+    "school": "Universidad de Colima, 2012 – 2016",
+    "languagesTitle": "Idiomas",
+    "spanish": "Español",
+    "native": "Nativo",
+    "english": "Inglés"
+  },
+  "contact": {
+    "title": "Trabajemos Juntos",
+    "body": "Si mi perfil encaja con lo que buscas, envíame un mensaje o escríbeme directamente.",
+    "name": "Nombre",
+    "email": "Correo",
+    "message": "Mensaje",
+    "send": "Enviar Mensaje",
+    "sending": "Enviando…",
+    "ok": "Mensaje enviado. ¡Gracias!",
+    "error": "El mensaje no se envió. Inténtalo de nuevo o escríbeme por correo.",
+    "direct": "O escríbeme directamente",
+    "mail": "Correo",
+    "copyMail": "Copiar correo",
+    "formTitle": "Nuevo mensaje"
+  },
+  "themes": {
+    "theme": "Tema de color",
+    "sun": "Tema Sun",
+    "light": "Tema claro",
+    "dark": "Tema oscuro"
+  }
+}

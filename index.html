@@ -2,9 +2,23 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Manuel Damian</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#2d2a2e" />
+    <meta name="description" content="Manuel Damián, Software Engineer. JavaScript, TypeScript, React and Node.js." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://manueldamian.netlify.app/" />
+    <meta property="og:title" content="Manuel Damián | Software Engineer" />
+    <meta property="og:description" content="Software Engineer. JavaScript, TypeScript, React and Node.js." />
+    <meta property="og:image" content="https://manueldamian.netlify.app/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Manuel Damián | Software Engineer</title>
+    <script>
+      const saved = localStorage.getItem('theme')
+      document.documentElement.dataset.theme = ['sun', 'light', 'dark'].includes(saved)
+        ? saved
+        : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+    </script>
   </head>
   <body>
     <div id="root"></div>

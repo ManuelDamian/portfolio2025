@@ -1,0 +1,138 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "label": "Main",
+    "projects": "Projects",
+    "experience": "Experience",
+    "skills": "Skills",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Menu",
+    "lang": "Cambiar a español"
+  },
+  "hero": {
+    "role": "Software Engineer",
+    "intro": "Software developer with 5+ years of experience building web pages and applications with JavaScript, TypeScript and React, and connecting them to server data.",
+    "contact": "Contact Me",
+    "cv": "Download CV",
+    "whoami": "Manuel Damián, Software Engineer",
+    "installed": "Installed. This window runs on it."
+  },
+  "projects": {
+    "title": "Open Source",
+    "summary": "A lightweight, animated terminal window for React, written in TypeScript. It types commands, draws progress bars and takes lines as an array or as JSX. The terminal at the top of this page is that component.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyFail": "Copy failed. Select the command and copy it manually.",
+    "npm": "View on npm",
+    "github": "View on GitHub"
+  },
+  "experience": {
+    "title": "Experience",
+    "jobs": [
+      {
+        "company": "NeonDomain",
+        "role": "Full Stack Developer",
+        "points": [
+          "Built React components and managed their behavior and state.",
+          "Wrote JavaScript and TypeScript with error handling.",
+          "Created and maintained client–server connections with Node.js.",
+          "Verified APIs with Postman.",
+          "Created SQL databases and tables, and managed their data.",
+          "Organized and maintained code with Git."
+        ]
+      },
+      {
+        "company": "VoolcanCode",
+        "role": "Frontend Developer",
+        "points": [
+          "Built responsive web pages with HTML and CSS.",
+          "Created interface components with JavaScript and React.",
+          "Wrote clean TypeScript to prevent errors that plain JavaScript lets through.",
+          "Created and maintained client–server connections with Node.js, JavaScript and TypeScript, handling asynchronous data and errors.",
+          "Used Postman to test APIs and verify their data.",
+          "Organized and maintained code with Git."
+        ]
+      },
+      {
+        "company": "AgileThought",
+        "role": "Frontend Developer",
+        "points": [
+          "Built web features with React and JavaScript.",
+          "Connected the interface to backend services and handled their responses.",
+          "Organized and maintained code with Git."
+        ]
+      },
+      {
+        "company": "Softtek",
+        "role": "Software Engineer",
+        "points": [
+          "Maintained internal development tools and fixed bugs.",
+          "Organized and maintained code with Git."
+        ]
+      },
+      {
+        "company": "TCS (Tata Consultancy Services)",
+        "role": "Software Engineer",
+        "points": [
+          "Helped with software maintenance and information processing.",
+          "Created and modified basic SQL queries.",
+          "Organized and maintained code with Git."
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "responsive": "Responsive Design",
+    "inProgress": "Certification in progress",
+    "use": {
+      "react": "Components, their behavior and state.",
+      "ts": "Cleaner code and fewer errors before they happen.",
+      "js": "Application logic, asynchronous data and error handling.",
+      "node": "Connections between the client and the server.",
+      "sql": "Databases, tables and queries.",
+      "postman": "API testing.",
+      "html": "Page structure.",
+      "css": "Styling.",
+      "git": "Version control.",
+      "responsive": "Any screen.",
+      "aws": "Cloud skills I am adding next."
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "body": "I build the parts of a product that people see and use, and I know how to connect them with server data, manage that data and keep the code under version control. I enjoy working in a team and making sure projects are easy to use.",
+    "photo": "Portrait of Manuel Damián",
+    "years": "5+",
+    "yearsLabel": "years building web pages and applications",
+    "educationTitle": "Education",
+    "degree": "Bachelor of Software Engineering",
+    "school": "University of Colima, 2012 – 2016",
+    "languagesTitle": "Languages",
+    "spanish": "Spanish",
+    "native": "Native",
+    "english": "English"
+  },
+  "contact": {
+    "title": "Let’s Work Together",
+    "body": "If my profile fits what you are looking for, send me a message or write to me directly.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "sending": "Sending…",
+    "ok": "Message sent. Thank you!",
+    "error": "The message was not sent. Try again or email me directly.",
+    "direct": "Or reach me directly",
+    "mail": "Email",
+    "copyMail": "Copy email address",
+    "formTitle": "New message"
+  },
+  "themes": {
+    "theme": "Color theme",
+    "sun": "Sun theme",
+    "light": "Light theme",
+    "dark": "Dark theme"
+  }
+}
